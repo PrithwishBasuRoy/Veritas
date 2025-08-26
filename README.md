@@ -126,3 +126,23 @@ python bench2verilog.py --bench subtractor_3-bit.bench --out subtractor_3-bit.v
   ```
 
 ---
+
+---
+
+## Project Links
+- **GitHub:** https://github.com/PrithwishBasuRoy/Veritas
+- **arXiv (PDF):** https://arxiv.org/pdf/2506.00005
+
+## Citation
+If you use Veritas in your research, please cite:
+```bibtex
+@misc{roy2025veritasdeterministicverilogcode,
+      title={Veritas: Deterministic Verilog Code Synthesis from LLM-Generated Conjunctive Normal Form}, 
+      author={Prithwish Basu Roy and Akashdeep Saha and Manaar Alam and Johann Knechtel and Michail Maniatakos and Ozgur Sinanoglu and Ramesh Karri},
+      year={2025},
+      eprint={2506.00005},
+      archivePrefix={arXiv},
+      primaryClass={cs.AR},
+      url={https://arxiv.org/abs/2506.00005}, 
+}
+```
